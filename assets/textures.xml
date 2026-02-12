@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<textures>
+    <!--player-->
+    <texture id="pRun_down" source="assets/TopDownCharacter/Character/Character_Down.png"/>
+    <texture id="pRun_down_left" source="assets/TopDownCharacter/Character/Character_DownLeft.png"/>
+    <texture id="pRun_down_right" source="assets/TopDownCharacter/Character/Character_DownRight.png"/>
+    <texture id="pRun_left" source="assets/TopDownCharacter/Character/Character_Left.png"/>
+    <texture id="pRun_right" source="assets/TopDownCharacter/Character/Character_Right.png"/>
+    <texture id="pRun_up" source="assets/TopDownCharacter/Character/Character_Up.png"/>
+    <texture id="pRun_up_left" source="assets/TopDownCharacter/Character/Character_UpLeft.png"/>
+    <texture id="pRun_up_right" source="assets/TopDownCharacter/Character/Character_UpRight.png"/>
+    <texture id="pSlash_down" source="assets/TopDownCharacter/Character/Character_SlashDown.png"/>
+    <texture id="pSlash_right" source="assets/TopDownCharacter/Character/Character_SlashRight.png"/>
+    <texture id="pSlash_up" source="assets/TopDownCharacter/Character/Character_SlashUp.png"/>
+    <texture id="pSlash_left" source="assets/TopDownCharacter/Character/Character_SlashLeft.png"/>
+    <!--Enemy-->
+    <texture id="zRun_down" source="assets/TopDownCharacter/Enemy/Character_Down.png"/>
+    <texture id="zRun_down_left" source="assets/TopDownCharacter/Enemy/Character_DownLeft.png"/>
+    <texture id="zRun_down_right" source="assets/TopDownCharacter/Enemy/Character_DownRight.png"/>
+    <texture id="zRun_left" source="assets/TopDownCharacter/Enemy/Character_Left.png"/>
+    <texture id="zRun_right" source="assets/TopDownCharacter/Enemy/Character_Right.png"/>
+    <texture id="zRun_up" source="assets/TopDownCharacter/Enemy/Character_Up.png"/>
+    <texture id="zRun_up_left" source="assets/TopDownCharacter/Enemy/Character_UpLeft.png"/>
+    <texture id="zRun_up_right" source="assets/TopDownCharacter/Enemy/Character_UpRight.png"/>
+    <!--Boutton-->
+    <texture id="home_n" source="assets/boutton/homeBTN_normal.png"/>
+    <texture id="home_h" source="assets/boutton/homeBTN_hover.png"/>
+    <texture id="home_p" source="assets/boutton/homeBTN_pressed.png"/>
+    <texture id="pause_n" source="assets/boutton/pauseBTN_normal.png"/>
+    <texture id="pause_h" source="assets/boutton/pauseBTN_hover.png"/>
+    <texture id="pause_p" source="assets/boutton/pauseBTN_pressed.png"/>
+    <texture id="option_n" source="assets/boutton/optionBTN_normal.png"/>
+    <texture id="option_h" source="assets/boutton/optionBTN_hover.png"/>
+    <texture id="option_p" source="assets/boutton/optionBTN_pressed.png"/>
+    <texture id="arrow_n" source="assets/boutton/arrowBTN_normal.png"/>
+    <texture id="arrow_p" source="assets/boutton/arrowBTN_pressed.png"/>
+    <texture id="resume_n" source="assets/boutton/resumeBTN_normal.png"/>
+    <texture id="resume_h" source="assets/boutton/resumeBTN_hover.png"/>
+    <texture id="resume_p" source="assets/boutton/resumeBTN_pressed.png"/>
+    <texture id="quit_n" source="assets/boutton/quitBTN_normal.png"/>
+    <texture id="quit_h" source="assets/boutton/quitBTN_hover.png"/>
+    <texture id="quit_p" source="assets/boutton/quitBTN_pressed.png"/>
+    <!--Border Menu-->
+    <texture id="menu1" source="assets/Border_and_Panels/01 Border 01.png"/>
+    <!--projectile-->
+    <texture id="sword" source="assets/Swords/swordDown.png"/>
+    <!--item-->
+    <texture id="potion" source="assets/antidote.png"/>
+    
+</textures>

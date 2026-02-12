@@ -1,0 +1,1 @@
+g++ -g -I src/include -L src/lib -o ../main main.cpp src/Core/*.cpp src/Graphics/*.cpp src/Object/*.cpp src/Characters/*.cpp src/Animation/*.cpp src/Inputs/*.cpp src/Timer/*.cpp src/Map/*.cpp src/Camera/*.cpp src/Collision/*.cpp src/ExternalLib/TinyXML/*.cpp src/Factory/*.cpp src/Widget/*.cpp -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_ttf -static-libgcc -static-libstdc++
