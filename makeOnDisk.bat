@@ -1,0 +1,1 @@
+..\MinGw\bin\g++ -I src/include -L src/lib -o main main.cpp src/Core/*.cpp src/Graphics/*.cpp src/Characters/*.cpp src/Animation/*.cpp src/Inputs/*.cpp src/Timer/*.cpp src/Map/*.cpp src/ExternalLib/TinyXML/*.cpp -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -static-libgcc -static-libstdc++
